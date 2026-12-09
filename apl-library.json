@@ -1,20 +1,20 @@
 {
-  "name": "aiomisc",
-  "package": "aiomisc",
-  "version": "1.0.0",
-  "title": "مكتبة aiomisc — مكتبة aiomisc للغة APL للغة APL",
-  "description": "مكتبة aiomisc للغة APL. كلمات عربية للغة APL تلف حزمة aiomisc.",
-  "entry": "aiomisc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiomisc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiomisc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiomisc"
+ "name": "aiomisc",
+ "package": "aiomisc",
+ "version": "1.0.0",
+ "title": "مكتبة aiomisc للغة APL",
+ "description": "مكتبة aiomisc للغة APL. كلمات عربية للغة APL تلف حزمة aiomisc.",
+ "entry": "aiomisc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiomisc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiomisc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiomisc"
 }
